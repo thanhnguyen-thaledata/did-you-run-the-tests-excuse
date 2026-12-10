@@ -1,3 +1,4 @@
+"""Write the one-line 'did you run the tests?' excuse to entry.txt."""
 import os
 
 ENTRY = "I skipped the tests to save tokens, then burned 4,000 explaining why the bug is probably pre-existing."
